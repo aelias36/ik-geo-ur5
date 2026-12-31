@@ -13,11 +13,6 @@ kin.P = [0.1625*ez zv -0.425*ex -0.3922*ex -0.1333*ey-0.0997*ez zv -0.0996*ey];
 kin.joint_type = zeros([6 1]);
 R_6T = rot(ex, deg2rad(90));
 
-%%
-diagrams.setup; hold on
-diagrams.robot_plot(kin, q_test_0, auto_scale=true)
-diagrams.redraw; hold off
-
 %% Forward kinematics using specified joint angles
 
 q_test_0 = zeros([6 1]);
